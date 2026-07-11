@@ -1,0 +1,47 @@
+.custom-navbar {
+    background-color: white;
+    box-shadow: 0 2px 4px #F2F1ED;
+    padding: 0;
+    overflow: visible;
+}
+.header-container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar-nav .nav-link {
+    color: #11278d;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #3c3f57;
+}
+
+.nav-item.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none !important;
+    position: absolute !important;
+    top: 163%;
+    left: 0;
+    margin-top: -0.15rem;
+    padding: 10px 15px;
+    font-size: 15px;
+    background-color: white;
+    border: none;
+    border-radius: 0;
+    box-shadow: 0 5px 15px rgba(221, 184, 184, 0.25);
+    border-top: 4px solid #081F89;
+    z-index: 1000;
+}
+
+.nav-item.dropdown:hover>.dropdown-menu {
+    display: block !important;
+}

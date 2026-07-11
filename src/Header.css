@@ -1,0 +1,47 @@
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.header-content {
+    width: 40%;
+    margin-left: 10%;
+    margin-top: 2%;
+}
+
+.header-content h1 {
+    font-size: 70px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #000e42
+}
+.header-content h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 100;
+    color: #4D5155
+}
+.header-content button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #00208A;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.header-image {
+    width: 30%;
+    margin-right: 13%;
+    margin-top: 1.5%;
+}
+
+
+.header p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px 0;
+    color: #555;
+}
